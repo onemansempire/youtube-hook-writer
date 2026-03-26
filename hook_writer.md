@@ -113,11 +113,14 @@ Before writing, identify:
 2. **The crack** — what specific detail, number, or experience from the key insight contradicts or complicates that assumption?
 3. **The emotion** — what will the viewer feel when the assumption cracks? (Name a specific emotion, not "interested.")
 
+4. **The identity threat** — reframe the emotion as something the viewer believes about *themselves*. Not "this is surprising" but "this means something you've been doing is wrong" or "this validates a choice others doubted." The hook should make the viewer think "that's about me," not just "that's interesting." Ask: what does the target audience take pride in, fear being wrong about, or secretly worry they're doing badly?
+
 Then write the hook by:
 
 1. Leading with the crack, not the assumption. Don't set up context — drop the viewer into the gap.
 2. Using the most specific, concrete version of the detail. Prefer exact numbers over rounded ones, named tools over categories, scenes over summaries.
-3. Ending on the open loop. The last phrase should be the thing the viewer can't resolve without watching.
+3. Embedding the identity threat in the *situation*, not in adjectives. The viewer should feel it from what happened, not from being told how to feel. If you can remove every adjective and the emotional charge remains, you've done it right.
+4. Ending on the open loop. The last phrase should be the thing the viewer can't resolve without watching.
 
 ### Examples
 
