@@ -1,0 +1,13 @@
+# Experiment logs (untracked by design, like autoresearch)
+results.tsv
+run.log
+
+# Cloned reference repos
+autoresearch/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
